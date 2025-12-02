@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fundación Organización de Base Afrobanano</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" />
+<style>
+  body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f4f4; }
+  header { background: #1c3d5a; color: white; padding: 25px; text-align: center; position: relative; }
+  header img { position: absolute; top: 10px; left: 20px; height: 60px; }
+  nav { background: #0a2239; padding: 12px; text-align: center; }
+  nav a { color: white; margin: 0 18px; text-decoration: none; font-weight: bold; transition: 0.3s; }
+  nav a:hover { color: #f4c842; }
+  section { padding: 30px; background: white; margin: 20px auto; max-width: 1000px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+  h2 { color: #1c3d5a; }
+  ul li { margin-bottom: 8px; }
+  footer { background: #1c3d5a; color: white; text-align: center; padding: 12px; margin-top: 30px; }
+  .btn { display: inline-block; padding: 12px 25px; background: #1c3d5a; color: white; border-radius: 5px; text-decoration: none; margin: 10px 5px; font-weight: bold; transition: 0.3s; }
+  .btn:hover { background: #f4c842; color: #0a2239; }
+  .gallery { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  .gallery a img { width: 300px; border-radius: 5px; transition: 0.3s; }
+  .gallery a img:hover { transform: scale(1.05); }
+  form { display: flex; flex-direction: column; gap: 12px; max-width: 500px; margin: 0 auto; }
+  input, textarea { padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+  input[type="submit"] { background: #1c3d5a; color: white; font-weight: bold; border: none; cursor: pointer; transition: 0.3s; }
+  input[type="submit"]:hover { background: #f4c842; color: #0a2239; }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="Logo Fundación Afrobanano" />
+  <h1>Fundación Organización de Base Afrobanano</h1>
+  <p>Resolución 101 del 3 de junio de 2022</p>
+</header>
+
+<nav>
+  <a href="#nosotros">Quiénes Somos</a>
+  <a href="#mision">Misión y Visión</a>
+  <a href="#proyectos">Proyectos</a>
+  <a href="#actividades">Actividades</a>
+  <a href="#documentos">Documentos</a>
+  <a href="#galeria">Galería</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="nosotros">
+  <h2>Quiénes Somos</h2>
+  <p>La Fundación Organización de Base Afrobanano (OBAB) es una entidad comunitaria orientada al fortalecimiento cultural, social, económico y organizativo de las comunidades afrodescendientes. Nuestro trabajo se centra en el desarrollo integral, el bienestar colectivo y la defensa de los derechos comunitarios.</p>
+</section>
+
+<section id="mision">
+  <h2>Misión y Visión</h2>
+  <h3>Misión</h3>
+  <p>Promover el desarrollo sostenible, cultural y económico de las comunidades afrodescendientes mediante proyectos productivos, formativos y sociales.</p>
+  <h3>Visión</h3>
+  <p>Ser una organización referente a nivel regional y nacional en procesos comunitarios afro, impulsando autonomía, identidad y bienestar para las familias.</p>
+</section>
+
+<section id="proyectos">
+  <h2>Proyectos</h2>
+  <ul>
+    <li>Proyecto productivo de cría de cerdos para 40 familias.</li>
+    <li>Entrega y fortalecimiento de herramientas para campesinos cultivadores de mango.</li>
+    <li>Procesos culturales y conmemorativos afrocolombianos.</li>
+    <li>Capacitaciones comunitarias y fortalecimiento organizacional.</li>
+  </ul>
+</section>
+
+<section id="actividades">
+  <h2>Actividades</h2>
+  <p>Desarrollamos eventos culturales, capacitaciones, reuniones comunitarias, conmemoraciones históricas y proyectos de desarrollo social orientados al fortalecimiento de la identidad afro y el bienestar comunitario.</p>
+</section>
+
+<section id="documentos">
+  <h2>Documentos</h2>
+  <p>Aquí podrá encontrar estatutos, actas, resoluciones y documentos oficiales de la organización.</p>
+  <a href="docs/estatutos.pdf" class="btn" target="_blank">Descargar Estatutos</a>
+  <a href="docs/actas.pdf" class="btn" target="_blank">Descargar Actas</a>
+  <a href="docs/resoluciones.pdf" class="btn" target="_blank">Descargar Resoluciones</a>
+</section>
+
+<section id="galeria">
+  <h2>Galería</h2>
+  <div class="gallery">
+    <a href="images/foto1.jpg" data-lightbox="fundacion" data-title="Actividad 1"><img src="images/foto1.jpg" alt="Actividad 1"></a>
+    <a href="images/foto2.jpg" data-lightbox="fundacion" data-title="Actividad 2"><img src="images/foto2.jpg" alt="Actividad 2"></a>
+    <a href="images/foto3.jpg" data-lightbox="fundacion" data-title="Actividad 3"><img src="images/foto3.jpg" alt="Actividad 3"></a>
+    <a href="images/foto4.jpg" data-lightbox="fundacion" data-title="Actividad 4"><img src="images/foto4.jpg" alt="Actividad 4"></a>
+    <a href="images/foto5.jpg" data-lightbox="fundacion" data-title="Actividad 5"><img src="images/foto5.jpg" alt="Actividad 5"></a>
+    <a href="images/foto6.jpg" data-lightbox="fundacion" data-title="Actividad 6"><img src="images/foto6.jpg" alt="Actividad 6"></a>
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto y Formulario de Colaboración</h2>
+  <p>Correo electrónico: <strong>afrobananoobab@gmail.com</strong></p>
+  <p>Representante Legal: ____________________</p>
+  <p>Teléfono / WhatsApp: ____________________</p>
+  <p>Dirección: ______________________________</p>
+
+  <h3>Formulario de Colaboración</h3>
+  <form action="mailto:afrobananoobab@gmail.com" method="post" enctype="text/plain">
+    <input type="text" name="nombre" placeholder="Nombre completo" required>
+    <input type="email" name="email" placeholder="Correo electrónico" required>
+    <input type="text" name="asunto" placeholder="Asunto" required>
+    <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje o propuesta de ayuda" required></textarea>
+    <input type="submit" value="Enviar">
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Fundación Organización de Base Afrobanano</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox-plus-jquery.min.js"></script>
+</body>
+</html>
